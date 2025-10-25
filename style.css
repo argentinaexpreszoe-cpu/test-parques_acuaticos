@@ -1,0 +1,414 @@
+/* ===== Reset básico ===== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #fdf6e3; /* color de respaldo */  
+}
+
+.fondo {
+  position: fixed;      /* siempre visible */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;    /* ajusta el video sin deformar */
+  z-index: -1;          /* detrás del contenido */
+}
+
+
+/* ===== Barra de navegación ===== */
+.barra-navegacion {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #0d1117;
+  color: white;
+  padding: 10px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+/* ===== Logo ===== */
+.logo-contenedor {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 200px;
+  height: 75px;
+  border-radius: 50%;
+}
+
+/* ===== Efecto de texto tipo agua ===== */
+.titulo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  background: linear-gradient(120deg, #00c3ff, #77e0ff, #0099cc);
+  background-size: 200% 200%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: agua 3s ease-in-out infinite;
+}
+
+/* ===== Menú principal ===== */
+.conten_menu {
+  display: flex;
+  gap: 15px;
+  width: 100%;
+  justify-content: flex-end;
+}
+
+.liga {
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  position: relative;
+  padding: 8px 12px;
+  transition: color 0.3s ease;
+  
+  /* 🔹 Efecto agua en enlaces */
+  background: linear-gradient(120deg, #00c3ff, #77e0ff, #0099cc);
+  background-size: 200% 200%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: agua 4s ease-in-out infinite;
+}
+
+.liga::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background: linear-gradient(90deg, #00bcd4, #77e0ff);
+  transition: width 0.3s ease;
+}
+
+.liga:hover::after {
+  width: 100%;
+}
+
+.inicio {
+    background-image: url('ruta/de/tu/imagen-alberca.jpg'); /* Imagen vibrante de albercas o parque acuático */
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.inicio::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 123, 255, 0); /* tono azul agua semitransparente */
+    z-index: 1;
+}
+
+.inicio-contenido {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    background-color: #00000093;
+    border-radius: 20px;
+    color: #ffffff;
+    max-width: 700px;
+    padding: 0 20px;
+    animation: fadeInUp 1s ease forwards;
+}
+
+.inicio-contenido h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+}
+
+.inicio-contenido p {
+    font-size: 1.3rem;
+    margin-bottom: 2rem;
+    line-height: 1.5;
+    text-shadow: 1px 1px 6px rgba(0,0,0,0.5);
+}
+
+.inicio-contenido button {
+    padding: 1rem 2.5rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(135deg, #00c6ff, #0072ff); /* degradado azul agua */
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+    margin: 20px;
+}
+
+.inicio-contenido button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.4);
+}
+
+.productos {
+    padding: 80px 20px;
+    background-color: #000000; /* azul muy claro de fondo */
+    text-align: center;
+}
+
+.productos h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #0072ff;
+}
+
+.productos p {
+    font-size: 1.2rem;
+    margin-bottom: 50px;
+    color: #bcbcbc;
+}
+
+.grid-productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.producto-card {
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.producto-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.producto-card h3 {
+    font-size: 1.5rem;
+    margin: 15px 0 10px;
+    color: #0072ff;
+}
+
+.producto-card p {
+    font-size: 1rem;
+    padding: 0 15px;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.producto-card button {
+    margin-bottom: 20px;
+    padding: 0.8rem 2rem;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.producto-card button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+}
+
+.producto-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.2);
+}
+
+
+.contacto {
+    padding: 80px 20px;
+    background-color: #00000070; /* azul muy claro de fondo */
+    text-align: center;
+}
+
+.contacto h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #0072ff;
+}
+
+.contacto p {
+    font-size: 1.2rem;
+    margin-bottom: 50px;
+    color: #bcbcbc;
+}
+
+.contacto-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.contacto-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+    width: 100%;
+    background-color: #0000008f;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.contacto-form input,
+.contacto-form textarea {
+    padding: 12px 15px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    width: 90%;
+    transition: border-color 0.3s ease;
+}
+
+.contacto-form input:focus,
+.contacto-form textarea:focus {
+    border-color: #0072ff;
+    outline: none;
+}
+
+.contacto-form button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.contacto-form button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+}
+
+
+.footer {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 50px 20px 20px;
+}
+
+.footer-contenido {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-info,
+.footer-contacto,
+.footer-redes {
+    flex: 1 1 250px;
+}
+
+.footer h3 {
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+    color: #fff;
+}
+
+.footer p {
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+.footer-redes .redes-icons a {
+    display: inline-block;
+    margin-right: 15px;
+    font-size: 1.5rem;
+    color: #fff;
+    transition: color 0.3s ease;
+}
+
+.footer-redes .redes-icons a:hover {
+    color: #00c6ff;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 0.9rem;
+    border-top: 1px solid rgba(255,255,255,0.3);
+    padding-top: 15px;
+}
+
+
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+/* ===== Animación del efecto de agua ===== */
+@keyframes agua {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ===== Botón hamburguesa (modo móvil) ===== */
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .conten_menu {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    right: 0;
+    top: 60px;
+    background-color: #0d1117;
+    width: 200px;
+    text-align: right;
+    padding: 10px;
+    border-radius: 0 0 0 10px;
+  }
+
+  .conten_menu.mostrar {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}

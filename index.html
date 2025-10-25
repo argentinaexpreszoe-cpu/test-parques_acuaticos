@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Parques Acuáticos</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+  <nav class="barra-navegacion">
+    <div class="logo-contenedor">
+      <h1 class="titulo">Parques Acuáticos</h1>
+    </div>
+
+    <div class="conten_menu">
+      <a href="#inicio" class="liga">Inicio</a>
+      <a href="#productos" class="liga">Productos</a>
+      <a href="#nosotros" class="liga">Nosotros</a>
+      <a href="#contactos" class="liga">Contactos</a>
+    </div>
+
+    <button class="menu-toggle" id="menuToggle">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </nav>
+
+  <video class="fondo" autoplay muted loop>
+    <source src="video.mp4" type="video/mp4">
+    Tu navegador no soporta el video de fondo.
+  </video>
+
+  <section class="inicio" id="inicio">
+    <div class="inicio-contenido">
+      <h1>¡Tu parque acuático empieza aquí!</h1>
+      <p>Albercas, accesorios y soluciones completas para disfrutar del agua con seguridad y estilo. Transformamos tus
+        espacios en experiencias inolvidables.</p>
+      <button>Explora Nuestros Productos</button>
+    </div>
+  </section>
+  <section class="productos">
+    <div class="productos-contenido">
+      <h2>Nuestros Productos</h2>
+      <p>Explora nuestra variedad de albercas, accesorios y soluciones para tu parque acuático.</p>
+      <div class="grid-productos">
+        <div class="producto-card">
+          <img src="alberca.jpg" alt="Alberca Clásica">
+          <h3>Alberca Clásica</h3>
+          <p>Perfecta para familias y jardines, fácil de instalar y mantener.</p>
+          <button>Ver Detalles</button>
+        </div>
+        <div class="producto-card">
+          <img src="tobogan.jpg" alt="Tobogán Acuático">
+          <h3>Tobogán Acuático</h3>
+          <p>Agrega diversión a tu parque con toboganes seguros y resistentes.</p>
+          <button>Ver Detalles</button>
+        </div>
+        <div class="producto-card">
+          <img src="axcesorios.jpg" alt="Accesorios">
+          <h3>Accesorios</h3>
+          <p>Flotadores, juegos de agua y más para complementar tu experiencia acuática.</p>
+          <button>Ver Detalles</button>
+        </div>
+        <!-- Puedes añadir más productos aquí -->
+      </div>
+    </div>
+  </section>
+
+  <section class="contacto">
+    <div class="contacto-contenido">
+      <h2>Contáctanos</h2>
+      <p>¿Tienes dudas o quieres una cotización? ¡Escríbenos y te responderemos lo antes posible!</p>
+      <div class="contacto-grid">
+        <form class="contacto-form">
+          <input type="text" name="nombre" placeholder="Tu Nombre" required>
+          <input type="email" name="email" placeholder="Tu Correo" required>
+          <input type="text" name="telefono" placeholder="Teléfono" required>
+          <textarea name="mensaje" placeholder="Tu Mensaje" rows="5" required></textarea>
+          <button type="submit">Enviar Mensaje</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-contenido">
+      <div class="footer-info">
+        <h3>Parques Acuáticos</h3>
+        <p>Transformamos tus espacios en experiencias acuáticas inolvidables.</p>
+      </div>
+      <div class="footer-contacto">
+        <h3>Contáctanos</h3>
+        <p><strong>Teléfono:</strong> 333-123-4567</p>
+        <p><strong>Email:</strong> contacto@parquesacuaticos.com</p>
+        <p><strong>Dirección:</strong> Calle del Agua 123, Ciudad Acuática</p>
+      </div>
+      <div class="footer-redes">
+        <h3>Síguenos</h3>
+        <div class="redes-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Parques Acuáticos. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>
